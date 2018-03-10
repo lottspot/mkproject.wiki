@@ -36,6 +36,6 @@ instance.load(pack)
 
 This method must be implemented by each loader class. Its job is to fetch assets
 from an external location and populate the `AssetPack` passed in the `pack` parameter
-with the fetched assets. This population should be performed using the [`AssetPack.register_path`](interface-asset-pack#assetpackregister_path) method. If
+with the fetched assets. This population should be performed using the [`AssetPack.register_path`](Interfaces/Asset-Pack#assetpackregister_path) method. If
 the loader fails to fetch any asset for any reason, it is expected to raise a
 `LoaderError`.
