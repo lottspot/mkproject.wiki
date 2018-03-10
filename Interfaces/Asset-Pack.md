@@ -89,7 +89,7 @@ The method accepts two optional parameters:
 
 
 - `cfg`: The value which will be passed to invoked transformers as [the
- `cfg` value for the transformers interface](interface-transformer)
+ `cfg` value for the transformers interface](Interfaces/Transformer)
 - `transform_map`: A dictionary of `{ 'transformer name': transformer_function }` pairs.
 
 If a `transform_map` is provided, each asset copy will be transformed using the transformers
