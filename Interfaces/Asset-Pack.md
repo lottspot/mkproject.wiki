@@ -77,7 +77,7 @@ Returns a dictionary containing all metadata associated with path `path`
 #### Spec
 
 ```
-instance.transform(cfg={}, transform_map={})
+instance.transform(transform_map={}, cfg={})
 ```
 
 #### Description
