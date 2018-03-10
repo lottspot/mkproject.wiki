@@ -22,7 +22,7 @@ class MyLoader(BaseLoader):
 
 This property is the value which the loader can use to
 locate the external resource to load assets from. It
-is populated in `__init__()`
+is populated by `__init__()`.
 
 ## Baseloader.load
 
