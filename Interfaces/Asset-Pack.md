@@ -6,7 +6,7 @@
 from mkproject.asset_pack import AssetPack
 asset_pack = AssetPack()
 
-asset_pack.register_path('/path/a', 'data-a', arbitrary_metadata='extra information')
+asset_pack.register_path('/path/a', 'data-a', {'arbitrary metadata': 'extra information'})
 asset_path.register_path('/path/b', 'data-b')
 
 asset_pack.paths()
@@ -14,7 +14,7 @@ asset_pack.paths()
 asset_pack.data('/path/a')
 # 'data-a'
 asset_pack.meta('/path/a')
-# {'arbitrary_metadata': 'extra_information'}
+# {'arbitrary metadata': 'extra information'}
 asset_pack.meta('/path/b')
 # {}
 
@@ -26,7 +26,7 @@ new_asset_pack = asset_pack.transform()
 #### Spec
 
 ```
-instance.register_path(path, data, **meta)
+instance.register_path(path, data, meta={})
 ```
 
 #### Description
@@ -36,7 +36,7 @@ Append asset data to the pack. Asset data has three properties:
 
 - `path`: A key representing the path under which this data is stored
 - `data`: The asset data
-- `meta`: Optional keyword arguments assigned as arbitrary metadata to the path
+- `meta`: Optional dictionary assigned as arbitrary metadata to the path
 
 ## AssetPack.paths
 
@@ -93,4 +93,4 @@ The method accepts two optional parameters:
 - `transform_map`: A dictionary of `{ 'transformer name': transformer_function }` pairs.
 
 If a `transform_map` is provided, each asset copy will be transformed using the transformers
-specified in its `pipeline` metadata value. The `pipeline` metadata value must be an iterable containing the names of all transformers to be invoked.
+specified in its `pipeline` metadata key. The value for the `pipeline` metadata key must be an iterable containing the names of all transformers to be invoked.
