@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Synopsis
 
 Input (Zip file contents)
