@@ -26,4 +26,4 @@ project-dir/
 
 ## Description
 
-This asset pack format is implemented in `mkproject.loader.zipfile.ZipfileLoader` and functions identically to the [directory asset pack](Pack-Formats/Directory), except that the `data/` and `meta/` directories are contained within a Zip file rather than a containing directory.
+This asset pack format is implemented in `mkproject.loader.zipfile.ZipfileLoader` and functions identically to the [directory asset pack](Pack-Formats/Directory), except that the `data/` and `meta/` directories are contained within a Zip archive rather than a containing directory.
