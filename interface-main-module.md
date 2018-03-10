@@ -1,4 +1,4 @@
-### Synopsis
+## Synopsis
 
 ```python
 import mkproject
@@ -6,7 +6,7 @@ asset_pack = mkproject.load('/path/to/pack')
 mkproject.dump('/path/to/new/project', asset_pack)
 ```
 
-### mkproject.load
+## mkproject.load
 
 #### Spec
 
@@ -19,7 +19,7 @@ mkproject.load(location, loader_class=DirectoryLoader)
 Fetch an asset pack from the external location `location` and load its contents into an `AssetPack`,
 returning the loaded `AssetPack` as a result. Optionally override the default `loader_class` of `DirectoryLoader`. Raises `mkproject.LoaderError` on failure.
 
-### mkproject.dump
+## mkproject.dump
 
 #### Spec
 
