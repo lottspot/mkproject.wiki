@@ -29,7 +29,7 @@ instance.register_path(path, data, **meta)
 
 #### Description
 
-This interface should only be used by [loaders](interface-loader).
+This interface should only be used by [loaders](Interfaces/Loader).
 Append asset data to the pack. Asset data has three properties:
 
 - `path`: A key representing the path under which this data is stored
