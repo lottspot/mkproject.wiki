@@ -17,6 +17,9 @@ asset_pack.meta('/path/a')
 # {'arbitrary metadata': 'extra information'}
 asset_pack.meta('/path/b')
 # {}
+asset_pack.assets()
+# (('/path/a', 'data-a', {'arbitrary metadata': 'extra information'}),
+#  ('/path/b', 'data-b', {}))
 
 new_asset_pack = asset_pack.transform()
 ```
@@ -73,6 +76,19 @@ instance.meta(path)
 #### Description
 
 Returns a dictionary containing all metadata associated with path `path`
+
+## AssetPack.assets
+
+#### Spec
+
+```
+instance.assets()
+```
+
+#### Description
+
+Returns a tuple of assets, within which each asset is itself
+represented as a tuple in the order `(path, data, meta)`.
 
 ## AssetPack.transform
 
