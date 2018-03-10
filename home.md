@@ -1,4 +1,4 @@
 Index
 
-- [Intefaces](interfaces)
-- [Asset Pack Formats](pack-formats)
+- [Intefaces](Interfaces)
+- [Asset Pack Formats](Pack-Formats)
