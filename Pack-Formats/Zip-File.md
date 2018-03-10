@@ -1,6 +1,6 @@
 ## Synopsis
 
-Input
+Input (Zip file contents)
 ```
 meta/
 meta/a.json
@@ -14,7 +14,7 @@ data/sub/b
 data/b
 ```
 
-Output
+Output (Project directory)
 ```
 project-dir/
 ├── a
