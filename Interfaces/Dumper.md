@@ -3,8 +3,8 @@
 ## Synopsis
 
 ```python
-from mkpython.dumper import BaseDumper
-from mkpython.dumper import DumperError
+from mkproject.dumper import BaseDumper
+from mkproject.dumper import DumperError
 
 class MyDumper(BaseDumper):
   def dump(self, pack):
