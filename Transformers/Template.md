@@ -4,4 +4,5 @@ This transformer is invoked on any asset which includes `template` in its pipeli
 
 - `asset_path`: The path value of the asset being transformed
 - `**`: The asset metadata will be merged into the project level configuration
- and the resulting map will be unpacked and passed as keyword arguments
+ (project level config taking precedence) and the resulting map will be unpacked
+ and passed as keyword arguments
