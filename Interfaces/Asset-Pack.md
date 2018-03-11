@@ -106,7 +106,7 @@ The method accepts two optional parameters:
 
 - `cfg`: The value which will be passed to invoked transformers as [the
  `cfg` value for the transformers interface](Interfaces/Transformer)
-- `transform_map`: A dictionary of `{ 'transformer class name': transformer_class }` pairs.
+- `transform_map`: A mapping of `{ 'transformer_class.name': transformer_class }` pairs.
 
 If a `transform_map` is provided, each asset copy will be transformed using the transformers
 specified in its `pipeline` metadata key. The value for the `pipeline` metadata key must be an iterable containing the names of all transformers to be invoked.
