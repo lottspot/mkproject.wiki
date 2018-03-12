@@ -12,6 +12,7 @@ class MyDumper(BaseDumper):
       for path in pack.paths():
         data = pack.data(path)
         self._write_asset(path, data)
+        self.log('dumped file: %s' % path)
     except EnvironmentError as e:
       raise DumperError(e)
   def _write_asset(self, path, data):
@@ -23,6 +24,14 @@ class MyDumper(BaseDumper):
 
 This value represents the base location which the write destination of all other
 assets should be relative to. It is populated by `__init__()`.
+
+
+## BaseDumper.log
+
+This attribute is a function allowing the dumper to output
+informational messages. The base implementation does not
+output messages messages anywhere, and this method should be overridden
+by the instantiator.
 
 ## BaseDumper.dump
 
