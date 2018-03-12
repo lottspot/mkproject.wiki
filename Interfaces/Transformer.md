@@ -13,7 +13,6 @@ class MyTransformer(BaseTransformer):
     try:
       # Use values from cfg and/or meta to perform transformations
       # on any or all of data, path, and meta
-      self.log('transformed file: %s' % path)
       return path, data, meta
     except EnvironmentError:
       raise TransformerError
@@ -26,14 +25,6 @@ class MyTransformer(BaseTransformer):
 This attribute must be defined in class implementations. This is the name
 which assets should specify in their `pipeline` metadata property in order
 to invoke this transformer.
-
-
-## BaseTransformer.log
-
-This attribute is a function allowing the transformer to output
-informational messages. The base implementation does not
-output messages messages anywhere, and this method should be overridden
-by the instantiator.
 
 ## BaseTransformer.transform
 
