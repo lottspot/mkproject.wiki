@@ -11,6 +11,7 @@ class MyLoader(BaseLoader):
     try:
       for path, data, meta in self._fetch_external(self.location):
         pack.register_path(path, data, **meta)
+        self.log('loaded: %s' % path)
     except EnvironmentError as e:
       raise LoaderError(e)
   def _fetch_external(self, location):
@@ -25,6 +26,13 @@ class MyLoader(BaseLoader):
 This property is the value which the loader can use to
 locate the external resource to load assets from. It
 is populated by `__init__()`.
+
+## BaseLoader.log
+
+This attribute is a function allowing the loader to output
+informational messages. The base implementation does not
+output messages messages anywhere, and this method should be overridden
+by the instantiator.
 
 ## Baseloader.load
 
